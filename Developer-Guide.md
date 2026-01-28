@@ -36,6 +36,13 @@ if (eco.withdraw(uuid, 50.0, "Purchased" + item)) {
     player.sendMessage("You do not have enough money");
 }
 
+// Transfer
+if (eco.transfer(uuid, to_uuid, amount, reason)) {
+    player.sendMessage("Transaction successful!");
+} else {
+    player.sendMessage("You do not have enough money");
+}
+
 // Formatting tools
 eco.format(amount);      // e.g. 1k, 1m, 1t
 eco.formatShort(amount); // e.g. 1,000.00 or 1.000,00
@@ -43,6 +50,13 @@ eco.formatShort(amount); // e.g. 1,000.00 or 1.000,00
 // Get configuration
 String prefix = eco.getEcoPrefix();       // e.g. $, £
 String config = eco.getConfig(configKey); // Get any config value
+
+Map<UUID, Double> allBalances = eco.getAllBalances();
+
+String playerName = eco.getCacheUsername(playerUuid);
+UUID playerUUID = eco.getCacheUuid(playerName);
+
+List<String> recentLogs = eco.getLogs(amount);
 ```
 ## 📝 Logging
 
