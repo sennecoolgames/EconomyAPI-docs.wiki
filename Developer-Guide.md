@@ -51,11 +51,14 @@ eco.formatShort(amount); // e.g. 1,000.00 or 1.000,00
 String prefix = eco.getEcoPrefix();       // e.g. $, £
 String config = eco.getConfig(configKey); // Get any config value
 
-Map<UUID, Double> allBalances = eco.getAllBalances();
+// Get a Map of all balances and the UUID of this player
+Map<UUID, Double> allBalances = eco.getAllBalances();   // Only works with internal provider
 
+// Get the player name from the UUID or the UUID from the player name
 String playerName = eco.getCacheUsername(playerUuid);
 UUID playerUUID = eco.getCacheUuid(playerName);
 
+// Get a list of the most recent logs
 List<String> recentLogs = eco.getLogs(amount);
 ```
 ## 📝 Logging
