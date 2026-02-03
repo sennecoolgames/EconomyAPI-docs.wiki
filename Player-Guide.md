@@ -46,8 +46,15 @@ The configuration file allows you to set starting balances and bridge to other s
   "logRetentionDays": 7,
   "startingBalance": 500.0,
   "bridgeMode": "none",
-  "formatType": "US"
-
+  "formatType": "US",
+  "disableMobKillRewards": false,
+  "disablePlayerKillRewards": false,
+  "rewards": {
+    "mobKillMin": 5.0,
+    "mobKillMax": 10.0,
+    "playerKillMin": 50.0,
+    "playerKillMax": 75.0
+  }
 }
 ```
 
