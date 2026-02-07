@@ -63,6 +63,7 @@ If you are using another economy mod, you can bridge EconomyAPI to use its data 
 * none/internal just uses the built in economy
 * [TheEconomy](https://www.curseforge.com/hytale/mods/theeconomy)
 * [EcoTale](https://www.curseforge.com/hytale/mods/ecotale)
+* [HyEssentialsX](https://www.curseforge.com/hytale/mods/hyessentialsx)
 
 ### Format Type:
 This can be either set to EU or US to change how the mod formats values:
