@@ -25,7 +25,7 @@ By itself, this mod is a **Library/Dependency**. It doesn't add items or blocks 
 | `/pay <player> <amount>` | Pay another player. | `economyapi.user.command.pay` |
 | `/baltop` | View the top 5 richest players. | `economyapi.user.command.baltop` |
 | `/setbalance <player> <amount>` | Set a player's balance. | `economyapi.admin.command.setbalance` |
-
+| `/eco save` | Force save all economy data | `economyapi.admin.command.forcesave` |
 
 
 ## 📦 Installation
@@ -54,7 +54,18 @@ The configuration file allows you to set starting balances and bridge to other s
     "mobKillMax": 10.0,
     "playerKillMin": 50.0,
     "playerKillMax": 75.0
-  }
+  },
+  "storageType": "json",
+  "mongodb": {
+    "uri": "mongodb://localhost:27017",
+    "database": "economyapi"
+  },
+  "mysql": {
+    "uri": "mysql://localhost:3306",
+    "database": "economyapi",
+    "username": "economyuser",
+    "password": "economyPassword"
+  }
 }
 ```
 
