@@ -1,7 +1,5 @@
 ## 💰 Economy API
 
----
-
 ### 📖 Documentation
 * [🎮 **Player Guide**](Player-Guide)
 * [👨‍💻 **Developer Guide**](Developer-Guide)
