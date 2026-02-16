@@ -68,3 +68,7 @@ We provide you with the option to add reasons to deposits, withdrawals and setba
 ## 💿 Ecosystem
 
 > **Get your mod featured on here!** Just send me a message via curseforge or via discord (sennecoolgames) to be added to the list.
+* [Simple Banker](https://curseforge.com/hytale/mods/simplebanker)
+* [Simple Gambler](https://curseforge.com/hytale/mods/simplegambler)
+* [Rankup System](https://curseforge.com/hytale/mods/rankup-system)
+
