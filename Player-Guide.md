@@ -55,17 +55,17 @@ The configuration file allows you to set starting balances and bridge to other s
     "playerKillMin": 50.0,
     "playerKillMax": 75.0
   },
-  "storageType": "json",
-  "mongodb": {
-    "uri": "mongodb://localhost:27017",
-    "database": "economyapi"
-  },
-  "mysql": {
-    "uri": "mysql://localhost:3306",
-    "database": "economyapi",
-    "username": "economyuser",
-    "password": "economyPassword"
-  }
+  "storageType": "json",
+  "mongodb": {
+    "uri": "mongodb://localhost:27017",
+    "database": "economyapi"
+  },
+  "mysql": {
+    "uri": "mysql://localhost:3306",
+    "database": "economyapi",
+    "username": "economyuser",
+    "password": "economyPassword"
+  }
 }
 ```
 
@@ -75,6 +75,12 @@ If you are using another economy mod, you can bridge EconomyAPI to use its data 
 * [TheEconomy](https://www.curseforge.com/hytale/mods/theeconomy)
 * [EcoTale](https://www.curseforge.com/hytale/mods/ecotale)
 * [HyEssentialsX](https://www.curseforge.com/hytale/mods/hyessentialsx)
+
+### Storage Types:
+When using the internal provider you can specify where to save the balances
+* Json (Default): Saves the balances in a file in the mods data folder
+* MySQL: Stores the data inside a MySQL database (Needs to be filled in below)
+* MongoDB: Stores the data inside a MongoDB database (Needs to be filled in below)
 
 ### Format Type:
 This can be either set to EU or US to change how the mod formats values:
