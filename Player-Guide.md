@@ -24,6 +24,7 @@ By itself, this mod is a **Library/Dependency**. It doesn't add items or blocks 
 | `/balance [player]` | Check a player's balance. | `economyapi.user.command.balance` |
 | `/pay <player> <amount>` | Pay another player. | `economyapi.user.command.pay` |
 | `/baltop` | View the top 5 richest players | `economyapi.user.command.baltop` |
+| `/eco stats` | Shows some cool stats about the server's economy | `economyapi.user.command.stats` |
 | `/setbalance <player> <amount>` | Set a player's balance | `economyapi.admin.command.setbalance` |
 | `/deposit <player> <amount>` | Gives the player money | `economyapi.admin.command.deposit` |
 | `/withdraw <player> <amount>` | Takes money from a player | `economyapi.admin.command.withdraw` |
