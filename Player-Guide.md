@@ -78,6 +78,7 @@ If you are using another economy mod, you can bridge EconomyAPI to use its data 
 * [TheEconomy](https://www.curseforge.com/hytale/mods/theeconomy)
 * [EcoTale](https://www.curseforge.com/hytale/mods/ecotale)
 * [HyEssentialsX](https://www.curseforge.com/hytale/mods/hyessentialsx)
+* [VaultUnlocked](https://www.curseforge.com/hytale/mods/vaultunlocked) (This can be used to connect to any other economy mod that supports VaultUnlocked)
 
 ### Storage Types:
 When using the internal provider you can specify where to save the balances
