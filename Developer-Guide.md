@@ -18,7 +18,7 @@ EconomyAPI is a simple to understand economy mod that makes your mod accecible f
 ```java
 import com.sennecoolgames.economyapi.EconomyAPI; 
 
-EconomyAPI eco = EconomyAPI.getAPI();
+EconomyAPI eco = EconomyAPI.getAPI("MyPlugin");
 
 // Get balance
 double wallet = eco.getBalance(uuid);
@@ -44,8 +44,8 @@ if (eco.transfer(uuid, to_uuid, amount, reason)) {
 }
 
 // Formatting tools
-eco.format(amount);      // e.g. 1k, 1m, 1t
-eco.formatShort(amount); // e.g. 1,000.00 or 1.000,00
+String formattedBal = eco.format(amount);      // e.g. 1k, 1m, 1t
+String formattedBal = eco.formatShort(amount); // e.g. 1,000.00 or 1.000,00
 
 // Get configuration
 String prefix = eco.getEcoPrefix();       // e.g. $, £
